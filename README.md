@@ -1,4 +1,3 @@
-# Cognetix_ECommerce-Dataset-Analysis
 # E-Commerce Dataset Analysis
 
 ## 📌 Objective
